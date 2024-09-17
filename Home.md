@@ -3,9 +3,9 @@
 
 <h2>Levels</h2>
 <ul>
-  <li><a href="/Level-0-Getting-Started">Level 0 - Getting Started with Basics 💪</a></li>
-  <li><a href="/Level-1-Apprentice">Level 1 - Hands-on Computer Vision with Deep Learning 🔥</a></li>
-  <li><a href="/Level-2-Hero">Level 2 - Large Vision Models (LVMs) ⚡</a></li>
+  <li><a href="./L0-Zero">Level 0 - Getting Started with Basics 💪</a></li>
+  <li><a href="./L1-Apprentice">Level 1 - Hands-on Computer Vision with Deep Learning 🔥</a></li>
+  <li><a href="./L2-Hero">Level 2 - Large Vision Models (LVMs) ⚡</a></li>
 </ul>
 
 <h2>What You'll Learn</h2>
