@@ -1,4 +1,4 @@
-<h1>Computer Vision Challenge</h1>
+<h1>Computer Vision Challenge Wiki</h1>
 <p>Welcome to the Computer Vision Challenge project! This documentation contains detailed challenges that will guide you through mastering computer vision techniques, from beginner to advanced levels.</p>
 
 <h2>Levels</h2>
