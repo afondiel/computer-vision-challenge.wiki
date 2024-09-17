@@ -1,4 +1,4 @@
-<h1>Computer Vision Challenges</h1>
+<h1>Computer Vision Challenge</h1>
 <ul>
   <li><a href="./">Home</a></li>
   <li><a href="./L0-Zero">Level 0 - Getting Started with Basics</a></li>
